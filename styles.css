@@ -7,11 +7,11 @@
     display: flex;
     justify-content: center;
     align-items: center;
-	background-color: #8B0000;
+	background-color: darkred;
 }
 
 .item item-1{
 	width: 100px;
 	height: 100px;
-	background-color: #8B0000;
+	background-color: darkred;
 }
