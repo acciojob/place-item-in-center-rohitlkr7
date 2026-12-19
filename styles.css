@@ -1,16 +1,15 @@
 
-/* Your CSS Code here. */
 .holder {
-    width: 100px;
-    height: 100px;
+    width: 100vw;
+    height: 100vh;
+
     display: flex;
     justify-content: center;
     align-items: center;
-	background-color: darkred;
 }
 
-.item item-1{
-	width: 100px;
-	height: 100px;
-	background-color: darkred;
+.item-1 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
 }
